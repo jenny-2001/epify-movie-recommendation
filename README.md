@@ -29,4 +29,4 @@ Add the installation and execution commands according to the project setup.
 - Improved recommendation algorithms
 
 ## Author
-Jenny
+Sofia
